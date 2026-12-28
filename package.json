@@ -26,7 +26,7 @@
     },
     "dependencies": {
         "@hono/node-server": "^2.1.13",
-        "@hono/zod-openapi": "^1.6.4",
+        "@hono/zod-openapi": "^1.7.0",
         "@scalar/hono-api-reference": "^0.12.34",
         "dotenv": "^18.0.10",
         "dotenv-expand": "^1000.0.0",
